@@ -1,0 +1,53 @@
+{
+  "name": "strapi-plugin-makepay",
+  "version": "0.1.0",
+  "description": "Strapi 5 server plugin for MakePay payment links and signed webhooks.",
+  "license": "MIT",
+  "author": "MakePay <info@makepay.io>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-strapi-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/makecryptoio/makepay-strapi-plugin/issues"
+  },
+  "homepage": "https://github.com/makecryptoio/makepay-strapi-plugin#readme",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "makepay",
+    "payments",
+    "webhooks"
+  ],
+  "type": "commonjs",
+  "main": "dist/server/index.js",
+  "files": [
+    "dist",
+    "server",
+    "README.md",
+    "LICENSE"
+  ],
+  "strapi": {
+    "name": "makepay",
+    "displayName": "MakePay",
+    "description": "Create MakePay payment links and verify signed webhooks from Strapi."
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx --test test/*.test.ts",
+    "validate": "node scripts/validate.mjs"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@strapi/strapi": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
